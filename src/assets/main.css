@@ -1,0 +1,17 @@
+@import './base.css';
+
+:root {
+  --accent: #ff7b5a;
+  --accent-strong: #ff5f6d;
+  --accent-success: #21c073;
+  --gauge-track: #edf1f7;
+  --soft-bg: #e8f3ef;
+}
+
+body {
+  background: var(--soft-bg);
+}
+
+#app {
+  min-height: 100vh;
+}
